@@ -5,5 +5,9 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - name: Afficher les fichiers
+      - name: Afficher les fichiers avant checkout
+        run: ls -la
+      - name: Checkout du code
+        uses: actions/checkout@v4
+      - name: Afficher les fichiers apres checkout
         run: ls -la
